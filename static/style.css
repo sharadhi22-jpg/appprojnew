@@ -1,0 +1,79 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Arial', sans-serif;
+}
+
+h2, h4 {
+    color: #333;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.list-group-item {
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #f1f1f1;
+}
+
+button {
+    border-radius: 8px !important;
+}
+.card {
+    border-radius: 12px;
+}
+
+select, button {
+    border-radius: 8px !important;
+}
+
+h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+/* === Compare Page Styling === */
+
+.compare-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.compare-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.compare-section-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #444;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.table {
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.back-btn {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+.plot-container {
+    margin-top: 20px;
+}
